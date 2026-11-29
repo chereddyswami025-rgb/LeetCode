@@ -9,6 +9,7 @@ class Solution {
                int ex_val=map.get(k);
                arr[0]=ex_val;
                arr[1]=i;
+               break;
 
             }
             else{
