@@ -20,7 +20,7 @@ class Solution {
           {
             j++;
           }
-          else if(sum>0 ){
+          else{
             k--;
           }
         }
