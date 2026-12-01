@@ -2,7 +2,7 @@ class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         HashSet<List<Integer>> set=new HashSet<>();
         int n=nums.length;
-        for(int i=0;i<n-1;i++){
+        for(int i=0;i<n-2;i++){
             HashSet<Integer> ele=new HashSet<>();
 
             for(int j=i+1;j<n;j++){
