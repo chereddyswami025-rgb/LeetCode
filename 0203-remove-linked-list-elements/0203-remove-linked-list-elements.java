@@ -10,27 +10,29 @@
  */
 class Solution {
     public ListNode removeElements(ListNode head, int val) {
-        ListNode prev=null,curr=head;
-        while(curr!=null){
-            if(curr.val==val){
-                if(prev==null){
-                    curr=curr.next;
-                    head=curr;
-                   
-                }
-                else{
-                prev.next=curr.next;
-                curr=curr.next;   
-
-                }
-                 
-            }
-            else{
-                prev=curr;
-                curr=curr.next;
-            }
+       List<Integer> list=new ArrayList<>();
+       ListNode temp=head;
+       while(temp!=null){
+        list.add(temp.val);
+        temp=temp.next;
+       }
+list.removeIf(x -> x == val);
+        ListNode head2=null,temp2=null;
+       for(int i=0;i<list.size();i++){
+        ListNode newnode=new ListNode(list.get(i));
+        if(head2==null){
+            head2=newnode;
+            temp2=newnode;
         }
-     
-        return head;
-    }
+        else{
+        temp2.next=newnode;
+        temp2=newnode;
+
+        }
+        
+
+       }
+          return head2;
+            
+        }      
 }
