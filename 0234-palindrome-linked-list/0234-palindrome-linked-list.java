@@ -10,29 +10,29 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        ListNode slow=head,fast=head,prev=null,fut;
-        while(fast!=null&&fast.next!=null){
-            slow=slow.next;
-            fast=fast.next.next;
+        ListNode slow = head, fast = head,prev=null,left,right,curr,temp;
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
-       
+        curr = slow;
+        while (curr != null) {
+            temp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = temp;
 
-        while(slow!=null){
-            fut=slow.next;
-            slow.next=prev;
-            prev=slow;
-            slow=fut;
         }
-
-        while(head!=null&&prev!=null){
-            if(head.val!=prev.val){
+        left=head;right=prev;
+        while(left!=null&&right!=null){
+            if(left.val!=right.val)
+            {
                 return false;
             }
-            head=head.next;
-            prev=prev.next;
+            left=left.next;
+            right=right.next;
         }
         return true;
 
-        
     }
 }
