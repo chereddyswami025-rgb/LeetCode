@@ -21,8 +21,8 @@ class Solution {
             curr.next = prev;
             prev = curr;
             curr = temp;
-
         }
+        
         left=head;right=prev;
         while(left!=null&&right!=null){
             if(left.val!=right.val)
