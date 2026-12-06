@@ -17,15 +17,15 @@ class Solution {
             temp = temp.next;
         }
         list.removeIf(x -> x == val);
-        ListNode head2 = null, temp2 = null;
+        ListNode head2 = null;
         for (int i = 0; i < list.size(); i++) {
             ListNode newnode = new ListNode(list.get(i));
             if (head2 == null) {
                 head2 = newnode;
-                temp2 = newnode;
+                temp = newnode;
             } else {
-                temp2.next = newnode;
-                temp2 = newnode;
+                temp.next = newnode;
+                temp = newnode;
 
             }
 
