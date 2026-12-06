@@ -10,7 +10,7 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        ListNode slow = head, fast = head,prev=null,left,right,curr,temp;
+        ListNode slow = head, fast = head,prev=null ,curr,temp;
         while (fast != null && fast.next != null) {
             slow = slow.next;
             fast = fast.next.next;
@@ -23,14 +23,14 @@ class Solution {
             curr = temp;
 
         }
-        left=head;right=prev;
-        while(left!=null&&right!=null){
-            if(left.val!=right.val)
+    
+        while(head!=null&&prev!=null){
+            if(head.val!=prev.val)
             {
                 return false;
             }
-            left=left.next;
-            right=right.next;
+            head=head.next;
+            prev=prev.next;
         }
         return true;
 
