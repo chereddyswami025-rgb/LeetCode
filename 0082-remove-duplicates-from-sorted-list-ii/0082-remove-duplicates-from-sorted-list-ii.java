@@ -29,10 +29,10 @@ hm.keySet().removeIf(key -> hm.get(key) > 1);
             ListNode newnode=new ListNode(key);
             if(head2==null){
                 head2=newnode;
-                temp=newnode;
+                temp=head2;
             }
             else{
-                 temp.next=newnode;
+            temp.next=newnode;
             temp=newnode;
 
             }
