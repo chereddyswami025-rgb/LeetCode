@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0344-reverse-string) |
+| [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3340-check-balanced-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/3340-check-balanced-string) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sliding Window
 |  |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
 ## Matrix
 |  |
 | ------- |
@@ -209,4 +212,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
+## Greedy
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
