@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3340-check-balanced-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/3340-check-balanced-string) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/chereddyswami025-rgb/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sliding Window
 |  |
