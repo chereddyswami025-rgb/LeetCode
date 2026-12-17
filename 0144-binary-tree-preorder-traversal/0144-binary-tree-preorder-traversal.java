@@ -18,8 +18,11 @@ class Solution {
         ArrayList<Integer> list=new ArrayList<>();
         Stack<TreeNode> st=new Stack<>();
         TreeNode curr=root;
+        if(curr==null){
+            return list;
+        }
         st.push(curr);
-        while(!st.empty()&&curr!=null){
+        while(!st.empty()){
             curr=st.pop();
             list.add(curr.val);
             if(curr.right!=null){
