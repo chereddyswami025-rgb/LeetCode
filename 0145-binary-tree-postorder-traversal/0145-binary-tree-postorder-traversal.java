@@ -4,6 +4,7 @@
  *     int val;
  *     TreeNode left;
  *     TreeNode right;
+
  *     TreeNode() {}
  *     TreeNode(int val) { this.val = val; }
  *     TreeNode(int val, TreeNode left, TreeNode right) {
@@ -15,28 +16,29 @@
  */
 class Solution {
     public List<Integer> postorderTraversal(TreeNode root) {
-        Stack<TreeNode> st=new Stack<>();
+        Stack<TreeNode> st1=new Stack<>();
+        Stack<TreeNode> st2=new Stack<>();
+
         ArrayList<Integer> list=new ArrayList<>();
         TreeNode curr=root;
         if(root==null){
             return list;
         }
-        curr=root;
-        st.push(curr);
-        while(!st.empty()){
-            curr=st.peek();
-            if(curr.left==null&&curr.right==null){
-                curr=st.pop();
-                list.add(curr.val);
+       
+        st1.push(curr);
+        while(!st1.empty()){
+            curr=st1.pop();
+            st2.push(curr);
+            if(curr.left!=null){
+                st1.push(curr.left);
             }
             if(curr.right!=null){
-                st.push(curr.right);
-                curr.right=null;
+                st1.push(curr.right);
             }
-            if(curr.left!=null){
-                st.push(curr.left);
-                curr.left=null;
-            }
+        }
+
+        while(!st2.empty()){
+            list.add(st2.pop().val);
         }
         return list;
     }
